@@ -465,7 +465,7 @@ html { scroll-behavior: smooth; }
 .status-pill i{width:8px;height:8px;border-radius:50%;background:var(--gold)}
 .status-pill.live i{background:var(--success)}
 .pipeline{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;margin-top:28px}
-.pipeline li{list-style:none;border-top:3px solid var(--line);padding-top:10px;font-size:13px;color:var(--ink-subtle)}
+.pipeline li{list-style:none;border-top:3px solid var(--line);padding-top:10px;font-size:12px;line-height:16px;color:var(--ink-subtle);min-width:0;overflow-wrap:anywhere;hyphens:auto}
 .pipeline li.done{border-color:var(--ink-muted);color:var(--ink-muted)}
 .pipeline li.now{border-color:var(--brand);color:var(--ink);font-weight:600}
 .pipeline{padding:0}
@@ -484,7 +484,7 @@ html { scroll-behavior: smooth; }
   <div class="cs-localnav-in">
     <a class="cs-localnav-title" href="#top">Nest Çekmece Modülü</a>
     <div class="cs-localnav-links"><a href="../">Tüm ürünler</a><a href="#one-cikanlar">Genel bakış</a><a href="#detaylar" data-open="tab-ozel">Özelleştir</a><a href="#paket">Paket</a><a href="#detaylar">Detaylar</a></div>
-    <a class="cs-btn cs-btn-primary cs-btn-sm" href="#satin-al">Haber ver</a>
+    <a class="cs-btn cs-btn-primary cs-btn-sm" href="#satin-al">Satın al</a>
   </div>
 </nav>
 
@@ -614,8 +614,8 @@ html { scroll-behavior: smooth; }
           <div><b class="mono">2</b><span>Zorluk /10</span></div>
         </div>
         <div class="buy-cta">
-          <a class="cs-btn cs-btn-primary" id="buy-btn" href="mailto:m.cansasmaz@gmail.com?subject=Nest Çekmece Modülü%20-%20haber%20ver">Hazır olunca haber ver</a><p class="buy-note" id="buy-note">Montaj kılavuzu hazır; malzeme listesi ve kesim dosyaları hazırlanıyor.</p>
-          <div class="contact" id="contact"><span>Yaz:</span><span class="mono" id="mail">m.cansasmaz@gmail.com</span><button class="copy" id="copy-mail" type="button">Kopyala</button></div>
+          <a class="cs-btn cs-btn-primary" id="buy-btn" href="https://www.wixapis.com/ecom/v1/checkout-templates/8bc9cf43-8eac-47ce-b6f9-b77f02e9486f/create-and-redirect-to-checkout?siteId=228a46f7-e0e9-4aa3-aaff-d95ef65945dd" target="_blank" rel="noopener">Dijital paketi satın al</a><p class="buy-note" id="buy-note">Güvenli ödeme cansasmaz.com mağazasında. Ödemeden sonra dosyalar e-postana gelir.</p>
+          <div class="contact" id="contact" hidden><span>Yaz:</span><span class="mono" id="mail">m.cansasmaz@gmail.com</span><button class="copy" id="copy-mail" type="button">Kopyala</button></div>
         </div>
       </div>
     </div>
@@ -644,7 +644,7 @@ html { scroll-behavior: smooth; }
   });
 
   /* Satın alma seçenekleri */
-  var opts = {"diy": {"label": "Hazır olunca haber ver", "href": "mailto:m.cansasmaz@gmail.com?subject=Nest Çekmece Modülü - haber ver", "contact": true}, "hazir": {"label": "Hazır ürün için fiyat al", "href": "mailto:m.cansasmaz@gmail.com?subject=Nest Çekmece Modülü - hazır ürün", "contact": true}, "birlikte": {"label": "Ölçülerini gönder", "href": "mailto:m.cansasmaz@gmail.com?subject=Nest Çekmece Modülü - beraber yapalım", "contact": true}};
+  var opts = {"diy": {"label": "Dijital paketi satın al", "href": "https://www.wixapis.com/ecom/v1/checkout-templates/8bc9cf43-8eac-47ce-b6f9-b77f02e9486f/create-and-redirect-to-checkout?siteId=228a46f7-e0e9-4aa3-aaff-d95ef65945dd", "contact": false, "note": "Güvenli ödeme cansasmaz.com mağazasında. Ödemeden sonra dosyalar e-postana gelir.", "target": "_blank"}, "hazir": {"label": "Hazır ürün için fiyat al", "href": "mailto:m.cansasmaz@gmail.com?subject=Nest Çekmece Modülü - hazır ürün", "contact": true}, "birlikte": {"label": "Ölçülerini gönder", "href": "mailto:m.cansasmaz@gmail.com?subject=Nest Çekmece Modülü - beraber yapalım", "contact": true}};
   var btn = document.getElementById('buy-btn'), note = document.getElementById('buy-note'), contact = document.getElementById('contact');
   Array.prototype.forEach.call(document.querySelectorAll('input[name="opt"]'), function (r) {
     r.addEventListener('change', function () { var o = opts[r.value]; btn.textContent = o.label; btn.href = o.href; if (o.contact) btn.removeAttribute('target'); else btn.setAttribute('target', '_blank'); if (o.note) note.textContent = o.note; note.hidden = o.contact && r.value !== 'diy'; contact.hidden = !o.contact; });

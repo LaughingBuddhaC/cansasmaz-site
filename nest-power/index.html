@@ -465,7 +465,7 @@ html { scroll-behavior: smooth; }
 .status-pill i{width:8px;height:8px;border-radius:50%;background:var(--gold)}
 .status-pill.live i{background:var(--success)}
 .pipeline{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;margin-top:28px}
-.pipeline li{list-style:none;border-top:3px solid var(--line);padding-top:10px;font-size:13px;color:var(--ink-subtle)}
+.pipeline li{list-style:none;border-top:3px solid var(--line);padding-top:10px;font-size:12px;line-height:16px;color:var(--ink-subtle);min-width:0;overflow-wrap:anywhere;hyphens:auto}
 .pipeline li.done{border-color:var(--ink-muted);color:var(--ink-muted)}
 .pipeline li.now{border-color:var(--brand);color:var(--ink);font-weight:600}
 .pipeline{padding:0}
@@ -485,7 +485,7 @@ html { scroll-behavior: smooth; }
   <div class="cs-localnav-in">
     <a class="cs-localnav-title" href="#top">Nest Enerji Modülü</a>
     <div class="cs-localnav-links"><a href="../">Tüm ürünler</a><a href="#one-cikanlar">Genel bakış</a><a href="#detaylar" data-open="tab-ozel">Özelleştir</a><a href="#paket">Paket</a><a href="#detaylar">Detaylar</a></div>
-    <a class="cs-btn cs-btn-primary cs-btn-sm" href="#satin-al">Haber ver</a>
+    <a class="cs-btn cs-btn-primary cs-btn-sm" href="#satin-al">Satın al</a>
   </div>
 </nav>
 
@@ -496,7 +496,7 @@ html { scroll-behavior: smooth; }
     <p class="intro">Taşınabilir güç istasyonunu, sigortaları ve 220 V / 12 V / USB-C çıkışlarını tek kutuda toplayan Nest modülü.</p>
     <p class="price">Dijital paket <span class="mono">€9,99</span><span class="soon-tag">Tasarımda</span></p>
     <div class="hero-ctas">
-      <a class="cs-btn cs-btn-primary" href="#satin-al">Hazır olunca haber ver</a>
+      <a class="cs-btn cs-btn-primary" href="#satin-al">Dijital paketi al</a>
       <a class="cs-link" href="#detaylar" data-open="tab-ozel">Ölçünü ve rengini seç</a>
     </div>
   </section>
@@ -604,15 +604,15 @@ html { scroll-behavior: smooth; }
     <div class="wrap wide buy">
       <div class="buy-media"><img src="img/iso-2.webp" alt="Nest Enerji Modülü" loading="lazy"></div>
       <div class="buy-side">
-        <div><span class="eyebrow">Durum: tasarım</span><h2 id="buy-h" style="margin-top:8px">Nasıl istersin?</h2></div>
+        <div><span class="eyebrow">Durum: dijital paket hazır</span><h2 id="buy-h" style="margin-top:8px">Nasıl istersin?</h2></div>
         <div class="cs-options" role="radiogroup" aria-label="Seçenek">
-          <label class="cs-option"><input type="radio" name="opt" value="diy" checked><span class="cs-option-title">Dijital paket</span><span class="cs-option-desc">Hazır olunca haber vereyim</span><span class="cs-option-price mono">€9,99</span></label>
+          <label class="cs-option"><input type="radio" name="opt" value="diy" checked><span class="cs-option-title">Dijital paket</span><span class="cs-option-desc">Montaj kılavuzu, kesim ve malzeme listeleri (PDF)</span><span class="cs-option-price mono">€9,99</span></label>
           <label class="cs-option"><input type="radio" name="opt" value="hazir"><span class="cs-option-title">Hazır ürün</span><span class="cs-option-desc">Senin için üretilir ve kurulur</span><span class="cs-option-price">Teklif al</span></label>
           <label class="cs-option"><input type="radio" name="opt" value="birlikte"><span class="cs-option-title">Beraber yapalım</span><span class="cs-option-desc">Ölçülerini paylaş, sana göre uyarlayalım</span><span class="cs-option-price">Teklif al</span></label>
         </div>
         <div class="buy-cta" id="durum">
-          <ol class="pipeline" aria-label="Ürün aşamaları"><li class="done">Konsept</li><li class="done">CAD</li><li class="now">Dokümantasyon</li><li>Medya</li><li>Yayına hazır</li><li>Yayında</li></ol>
-          <a class="cs-btn cs-btn-primary" id="buy-btn" href="mailto:m.cansasmaz@gmail.com?subject=Nest Enerji Modülü - haber ver" style="margin-top:24px">Hazır olunca haber ver</a><p class="buy-note" id="buy-note">Paket hazır olduğunda e-postayla haber veririm.</p>
+          <ol class="pipeline" aria-label="Ürün aşamaları"><li class="done">Konsept</li><li class="done">CAD</li><li class="done">Doküman</li><li class="now">Medya</li><li>Yayına hazır</li><li>Yayında</li></ol>
+          <a class="cs-btn cs-btn-primary" id="buy-btn" href="https://www.wixapis.com/ecom/v1/checkout-templates/401cb5bb-82b9-434e-b577-c85516df11fb/create-and-redirect-to-checkout?siteId=228a46f7-e0e9-4aa3-aaff-d95ef65945dd" target="_blank" rel="noopener" style="margin-top:24px">Dijital paketi satın al</a><p class="buy-note" id="buy-note">Güvenli ödeme cansasmaz.com mağazasında. Ödemeden sonra dosyalar e-postana gelir.</p>
           <div class="contact" id="contact" hidden><span>Yaz:</span><span class="mono" id="mail">m.cansasmaz@gmail.com</span><button class="copy" id="copy-mail" type="button">Kopyala</button></div>
         </div>
       </div>
@@ -642,10 +642,10 @@ html { scroll-behavior: smooth; }
   });
 
   /* Satın alma seçenekleri */
-  var opts = {"diy": {"label": "Hazır olunca haber ver", "href": "mailto:m.cansasmaz@gmail.com?subject=Nest Enerji Modülü - haber ver", "contact": false, "note": "Paket hazır olduğunda e-postayla haber veririm."}, "hazir": {"label": "Teklif iste", "href": "mailto:m.cansasmaz@gmail.com?subject=Nest Enerji Modülü - hazır ürün teklifi", "contact": false, "note": "Ölçü, renk ve teslim yerini yaz; fiyatı sana özel hesaplarım."}, "birlikte": {"label": "Ölçülerini gönder", "href": "mailto:m.cansasmaz@gmail.com?subject=Nest Enerji Modülü - beraber yapalım", "contact": true}};
+  var opts = {"diy": {"label": "Dijital paketi satın al", "href": "https://www.wixapis.com/ecom/v1/checkout-templates/401cb5bb-82b9-434e-b577-c85516df11fb/create-and-redirect-to-checkout?siteId=228a46f7-e0e9-4aa3-aaff-d95ef65945dd", "contact": false, "note": "Güvenli ödeme cansasmaz.com mağazasında. Ödemeden sonra dosyalar e-postana gelir.", "target": "_blank"}, "hazir": {"label": "Teklif iste", "href": "mailto:m.cansasmaz@gmail.com?subject=Nest Enerji Modülü - hazır ürün teklifi", "contact": false, "note": "Ölçü, renk ve teslim yerini yaz; fiyatı sana özel hesaplarım."}, "birlikte": {"label": "Ölçülerini gönder", "href": "mailto:m.cansasmaz@gmail.com?subject=Nest Enerji Modülü - beraber yapalım", "contact": true}};
   var btn = document.getElementById('buy-btn'), note = document.getElementById('buy-note'), contact = document.getElementById('contact');
   Array.prototype.forEach.call(document.querySelectorAll('input[name="opt"]'), function (r) {
-    r.addEventListener('change', function () { var o = opts[r.value]; btn.textContent = o.label; btn.href = o.href; btn.removeAttribute('target'); if (o.note) note.textContent = o.note; note.hidden = o.contact && r.value !== 'diy'; contact.hidden = !o.contact; });
+    r.addEventListener('change', function () { var o = opts[r.value]; btn.textContent = o.label; btn.href = o.href; if (o.target) { btn.target = o.target; btn.rel = 'noopener'; } else btn.removeAttribute('target'); if (o.note) note.textContent = o.note; note.hidden = o.contact && r.value !== 'diy'; contact.hidden = !o.contact; });
   });
   var copyBtn = document.getElementById('copy-mail');
   copyBtn.addEventListener('click', function () {

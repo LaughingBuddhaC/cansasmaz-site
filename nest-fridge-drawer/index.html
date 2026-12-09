@@ -465,7 +465,7 @@ html { scroll-behavior: smooth; }
 .status-pill i{width:8px;height:8px;border-radius:50%;background:var(--gold)}
 .status-pill.live i{background:var(--success)}
 .pipeline{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;margin-top:28px}
-.pipeline li{list-style:none;border-top:3px solid var(--line);padding-top:10px;font-size:13px;color:var(--ink-subtle)}
+.pipeline li{list-style:none;border-top:3px solid var(--line);padding-top:10px;font-size:12px;line-height:16px;color:var(--ink-subtle);min-width:0;overflow-wrap:anywhere;hyphens:auto}
 .pipeline li.done{border-color:var(--ink-muted);color:var(--ink-muted)}
 .pipeline li.now{border-color:var(--brand);color:var(--ink);font-weight:600}
 .pipeline{padding:0}
