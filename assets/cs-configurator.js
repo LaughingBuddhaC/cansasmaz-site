@@ -96,7 +96,8 @@
     });
     var reset = h('button', { type: 'button', class: 'cfg-link', text: 'Orijinal ölçüye dön' });
     reset.addEventListener('click', function () { applyPreset(0, true); });
-    dimsBox.appendChild(reset);
+    if (Object.keys(ctl).length) dimsBox.appendChild(reset);
+    else dimsBox.appendChild(h('p', { class: 'cfg-note', text: spec.olcuNotu || 'Bu üründe ölçü sabit.' }));
     side.appendChild(dimsBox);
     /* sonuç */
     var totP = h('b', { class: 'cfg-sum-v' }), totA = h('b', { class: 'cfg-sum-v' });

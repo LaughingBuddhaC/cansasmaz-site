@@ -478,12 +478,18 @@ html { scroll-behavior: smooth; }
 .related-list{display:flex;flex-wrap:wrap;gap:12px 24px}
 @media (max-width:734px){.pipeline{grid-template-columns:repeat(3,minmax(0,1fr))}}
 </style>
+<style>
+.convert { position: relative; background: var(--surface); border-radius: var(--radius-xl); overflow: hidden; height: clamp(480px, 74vh, 700px); }
+.convert iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.convert-note { margin-top: 16px; text-align: center; }
+@media (max-width: 734px) { .convert { height: min(560px, 80vh); margin-inline: -10px; } }
+</style>
 </head>
 <body>
 <nav class="cs-localnav" aria-label="Ürün">
   <div class="cs-localnav-in">
     <a class="cs-localnav-title" href="#top">Modüler Köpek Kafesi</a>
-    <div class="cs-localnav-links"><a href="../">Tüm ürünler</a><a href="#one-cikanlar">Genel bakış</a><a href="#detaylar" data-open="tab-ozel">Özelleştir</a><a href="#paket">Paket</a><a href="#detaylar">Detaylar</a></div>
+    <div class="cs-localnav-links"><a href="../">Tüm ürünler</a><a href="#one-cikanlar">Genel bakış</a><a href="#donusum">Dönüşüm</a><a href="#detaylar" data-open="tab-ozel">Özelleştir</a><a href="#paket">Paket</a><a href="#detaylar">Detaylar</a></div>
     <a class="cs-btn cs-btn-primary cs-btn-sm" href="#satin-al">Satın al</a>
   </div>
 </nav>
@@ -529,6 +535,17 @@ html { scroll-behavior: smooth; }
         <div class="cs-tile span-3 tile-img"><h3 class="cs-tile-title">Üstten.</h3><p class="cs-tile-text">Tavanın bir kısmı tel örgü, bir kısmı panel.</p><img src="img/ust.webp" alt="Modüler Köpek Kafesi, üstten görünüm" loading="lazy"></div>
         <div class="cs-tile span-3 tile-img"><h3 class="cs-tile-title">Önden.</h3><p class="cs-tile-text">Kapı tel örgü, menteşeli ve iki mandalla kapanıyor.</p><img src="img/on.webp" alt="Modüler Köpek Kafesi, önden görünüm" loading="lazy"></div>
       </div>
+    </div>
+  </section>
+
+  <section class="block" id="donusum" aria-labelledby="don-h">
+    <div class="wrap wide">
+      <div class="block-head center">
+        <h2 class="headline" id="don-h">İşi bitince masaya dönüşür.</h2>
+        <p class="intro">Köpeğin büyüdü, evin değişti: kafesi sök, aynı profil ve panellerle çalışma masası kur. Artanlardan bir duvar panosu çıkar. Set sonra komodine ya da rafa da dönüşür.</p>
+      </div>
+      <div class="convert"><iframe src="../transform/" title="Köpek kafesinin masaya, komodine ve rafa dönüştüğü 3D sahne" loading="lazy"></iframe></div>
+      <p class="muted small convert-note">Yeni profil kesilmez. Birkaç ek bağlantı parçası gerekir ve bazı panellerin köşesinden birkaç milimetre kırpılır.</p>
     </div>
   </section>
 
@@ -622,7 +639,7 @@ html { scroll-behavior: smooth; }
   </section>
 
   <section class="block block-alt" aria-label="Aynı aileden" style="padding-block:64px">
-    <div class="wrap"><span class="eyebrow">Evcil</span><h3 class="cs-tile-title" style="margin:6px 0 16px">Aynı sistemden</h3><div class="related-list"><a class="cs-link" href="../nest-drawer/">Nest Çekmece Modülü</a><a class="cs-link" href="../nest-fridge-drawer/">Nest Buzdolabı Çekmecesi</a><a class="cs-link" href="../nest-water-gas-drawer/">Nest Su ve Gaz Çekmecesi</a><a class="cs-link" href="../sigma-desk/">Sigma Çalışma Masası</a></div></div>
+    <div class="wrap"><span class="eyebrow">Evcil</span><h3 class="cs-tile-title" style="margin:6px 0 16px">Aynı sistemden</h3><div class="related-list"><a class="cs-link" href="../convertible-desk/">Kafesten Dönüşen Masa</a><a class="cs-link" href="../nest-drawer/">Nest Çekmece Modülü</a><a class="cs-link" href="../nest-fridge-drawer/">Nest Buzdolabı Çekmecesi</a><a class="cs-link" href="../nest-water-gas-drawer/">Nest Su ve Gaz Çekmecesi</a><a class="cs-link" href="../sigma-desk/">Sigma Çalışma Masası</a></div></div>
   </section>
 </main>
 

@@ -785,6 +785,68 @@
           "panel": "mavi"
         }
       ]
+    },
+    "donusen-masa": {
+      "slug": "sigma-donusen-masa",
+      "ad": "Kafesten Dönüşen Masa",
+      "olcuNotu": "Ölçü sabit: parçalar köpek kafesiyle ortak.",
+      "olcu": {
+        "w": 1180,
+        "h": 780,
+        "d": 600
+      },
+      "sinir": {
+        "w": {
+          "min": 1180,
+          "max": 1180,
+          "neden": "Parçalar kafesle ortak."
+        },
+        "h": {
+          "min": 780,
+          "max": 780,
+          "neden": "Parçalar kafesle ortak."
+        },
+        "d": {
+          "min": 600,
+          "max": 600,
+          "neden": "Parçalar kafesle ortak."
+        }
+      },
+      "hazir": [
+        {
+          "ad": "Kafesle aynı",
+          "aciklama": "Açık gri, koyu panel",
+          "olcu": {
+            "w": 1180,
+            "h": 780,
+            "d": 600
+          },
+          "profil": "acik-gri",
+          "panel": "koyu-gri"
+        },
+        {
+          "ad": "Koyu",
+          "aciklama": "Tek ton",
+          "olcu": {
+            "w": 1180,
+            "h": 780,
+            "d": 600
+          },
+          "profil": "koyu-gri",
+          "panel": "koyu-gri"
+        },
+        {
+          "ad": "Yeşil",
+          "aciklama": "Renkli tabla",
+          "olcu": {
+            "w": 1180,
+            "h": 780,
+            "d": 600
+          },
+          "profil": "koyu-gri",
+          "panel": "yesil"
+        }
+      ]
     }
   }
 }
