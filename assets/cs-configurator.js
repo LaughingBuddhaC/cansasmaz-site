@@ -67,7 +67,7 @@
       return h('div', { class: 'cfg-group' }, [h('h3', { class: 'cfg-h' }, [document.createTextNode(title + ' '), name]), wrap]);
     }
     var swP = swatches('profil', colors.profil, 'Profil rengi'), swN = swatches('panel', colors.panel, 'Panel rengi');
-    side.appendChild(swP); side.appendChild(swN);
+    side.appendChild(swP); if (spec.panelRenk !== false) side.appendChild(swN);
     side.appendChild(h('p', { class: 'cfg-note', text: colors.sabit + ' ' + colors.yuzey }));
     /* ölçüler */
     var dimsBox = h('div', { class: 'cfg-group' }, [h('h3', { class: 'cfg-h', text: 'Ölçüler' })]);
@@ -205,6 +205,7 @@
       var cut = sr ? sr.kesim : N.cutList(), pan = sr ? sr.paneller : N.panelList();
       var m = cut.reduce(function (t, r) { return t + r.boyMm * r.adet; }, 0) / 1000;
       var ar = pan.reduce(function (t, r) { var n = String(r.olcu).match(/\d+(?:[.,]\d+)?/g) || [0, 0]; return t + parseFloat(n[0]) * parseFloat(n[1]) * r.adet; }, 0) / 1e6;
+      if (!ar && spec.panelAlani) ar = spec.panelAlani;
       totP.textContent = m.toLocaleString('tr-TR', { maximumFractionDigits: 2 }) + ' m';
       totA.textContent = ar.toLocaleString('tr-TR', { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + ' m²';
       var notes = sr ? sr.notlar.map(function (x) { return x.metin || x.kural; }) : [];

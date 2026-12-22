@@ -51,15 +51,15 @@
       "ad": "Sigma Çalışma Masası",
       "tasarim": true,
       "olcu": {
-        "w": 780,
-        "h": 770,
-        "d": 590
+        "w": 800,
+        "h": 780,
+        "d": 600
       },
       "sinir": {
         "w": {
           "min": 600,
-          "max": 1600,
-          "neden": "60 cm altı tek kişilik çalışma alanı bırakmaz; 160 cm üstünde tabla ortadan destek ister."
+          "max": 850,
+          "neden": "60 cm altı tek kişiye dar gelir; 85 cm üstünde taşıma hesabı ara ayak istiyor. Daha genişi için Kafesten Dönüşen Masa ya da Beraber yapalım."
         },
         "h": {
           "min": 650,
@@ -77,20 +77,20 @@
           "ad": "Standart",
           "aciklama": "Orijinal ölçü",
           "olcu": {
-            "w": 780,
-            "h": 770,
-            "d": 590
+            "w": 800,
+            "h": 780,
+            "d": 600
           },
           "profil": "acik-gri",
           "panel": "koyu-gri"
         },
         {
-          "ad": "Geniş çalışma",
-          "aciklama": "İki ekran sığar",
+          "ad": "Derin",
+          "aciklama": "Büyük ekran için",
           "olcu": {
-            "w": 1200,
+            "w": 850,
             "h": 750,
-            "d": 600
+            "d": 700
           },
           "profil": "koyu-gri",
           "panel": "yesil"
@@ -99,7 +99,7 @@
           "ad": "Ayakta",
           "aciklama": "Ayakta çalışma yüksekliği",
           "olcu": {
-            "w": 1000,
+            "w": 800,
             "h": 1050,
             "d": 600
           },
@@ -112,9 +112,9 @@
       "slug": "nest-cekmece",
       "ad": "Nest Çekmece Modülü",
       "olcu": {
-        "w": 500,
+        "w": 480,
         "h": 200,
-        "d": 615
+        "d": 627
       },
       "sinir": {
         "w": {
@@ -123,13 +123,13 @@
           "neden": "30 cm Nest'in en dar modülü; 90 cm üstünde çekmece tabanı sehim yapar."
         },
         "h": {
-          "min": 150,
+          "min": 180,
           "max": 450,
           "neden": "15 cm altında ray ve kilit sığmaz; 45 cm üstü tek çekmece için fazla ağır."
         },
         "d": {
-          "min": 400,
-          "max": 750,
+          "min": 527,
+          "max": 727,
           "neden": "Teleskopik raylar 350–700 mm boylarında satılır."
         }
       },
@@ -138,9 +138,9 @@
           "ad": "Standart",
           "aciklama": "Orijinal ölçü",
           "olcu": {
-            "w": 500,
+            "w": 480,
             "h": 200,
-            "d": 615
+            "d": 627
           },
           "profil": "acik-gri",
           "panel": "koyu-gri"
@@ -151,7 +151,7 @@
           "olcu": {
             "w": 450,
             "h": 350,
-            "d": 565
+            "d": 627
           },
           "profil": "koyu-gri",
           "panel": "koyu-gri"
@@ -161,13 +161,14 @@
           "aciklama": "Alet çekmecesi",
           "olcu": {
             "w": 800,
-            "h": 150,
-            "d": 615
+            "h": 180,
+            "d": 627
           },
           "profil": "acik-gri",
           "panel": "kirmizi"
         }
-      ]
+      ],
+      "tasarim": true
     },
     "buzdolabi": {
       "slug": "nest-buzdolabi-cekmecesi",
@@ -380,6 +381,17 @@
       },
       "hazir": [
         {
+          "ad": "Boris",
+          "aciklama": "45 kg Golden Retriever",
+          "olcu": {
+            "w": 600,
+            "h": 800,
+            "d": 1205
+          },
+          "profil": "acik-gri",
+          "panel": "koyu-gri"
+        },
+        {
           "ad": "Küçük",
           "aciklama": "10 kg'a kadar",
           "olcu": {
@@ -400,17 +412,6 @@
           },
           "profil": "koyu-gri",
           "panel": "yesil"
-        },
-        {
-          "ad": "Boris",
-          "aciklama": "45 kg Golden Retriever",
-          "olcu": {
-            "w": 600,
-            "h": 800,
-            "d": 1205
-          },
-          "profil": "acik-gri",
-          "panel": "koyu-gri"
         }
       ]
     },
@@ -419,9 +420,9 @@
       "ad": "Sigma Yan Sehpa",
       "tasarim": true,
       "olcu": {
-        "w": 400,
-        "h": 520,
-        "d": 400
+        "w": 410,
+        "h": 523,
+        "d": 410
       },
       "sinir": {
         "w": {
@@ -442,23 +443,23 @@
       },
       "hazir": [
         {
-          "ad": "Küçük",
-          "aciklama": "Dar köşeler için",
+          "ad": "Standart",
+          "aciklama": "Orijinal ölçü",
           "olcu": {
-            "w": 350,
-            "h": 450,
-            "d": 350
+            "w": 410,
+            "h": 523,
+            "d": 410
           },
           "profil": "acik-gri",
           "panel": "koyu-gri"
         },
         {
-          "ad": "Standart",
-          "aciklama": "Orijinal ölçü",
+          "ad": "Küçük",
+          "aciklama": "Dar köşeler için",
           "olcu": {
-            "w": 400,
-            "h": 520,
-            "d": 400
+            "w": 350,
+            "h": 453,
+            "d": 350
           },
           "profil": "acik-gri",
           "panel": "koyu-gri"
@@ -468,7 +469,7 @@
           "aciklama": "Lamba ve kitaplar",
           "olcu": {
             "w": 550,
-            "h": 550,
+            "h": 553,
             "d": 450
           },
           "profil": "koyu-gri",
@@ -481,15 +482,15 @@
       "ad": "Sigma Antre ve Vestiyer",
       "tasarim": true,
       "olcu": {
-        "w": 900,
-        "h": 1800,
+        "w": 800,
+        "h": 1805,
         "d": 300
       },
       "sinir": {
         "w": {
           "min": 600,
-          "max": 1200,
-          "neden": "120 cm üstünde raflar ortadan destek ister."
+          "max": 960,
+          "neden": "96 cm üstünde askı çubuğu montların ağırlığında fazla esniyor."
         },
         "h": {
           "min": 1500,
@@ -504,22 +505,22 @@
       },
       "hazir": [
         {
-          "ad": "Dar",
-          "aciklama": "Kapı arkası",
+          "ad": "Standart",
+          "aciklama": "Orijinal ölçü",
           "olcu": {
-            "w": 600,
-            "h": 1800,
+            "w": 800,
+            "h": 1805,
             "d": 300
           },
           "profil": "acik-gri",
           "panel": "koyu-gri"
         },
         {
-          "ad": "Standart",
-          "aciklama": "Orijinal ölçü",
+          "ad": "Dar",
+          "aciklama": "Kapı arkası",
           "olcu": {
-            "w": 900,
-            "h": 1800,
+            "w": 600,
+            "h": 1805,
             "d": 300
           },
           "profil": "acik-gri",
@@ -527,10 +528,10 @@
         },
         {
           "ad": "Aile",
-          "aciklama": "Dört kişilik giriş",
+          "aciklama": "Daha geniş giriş",
           "olcu": {
-            "w": 1200,
-            "h": 1900,
+            "w": 950,
+            "h": 1905,
             "d": 350
           },
           "profil": "koyu-gri",
@@ -544,7 +545,7 @@
       "tasarim": true,
       "olcu": {
         "w": 1600,
-        "h": 350,
+        "h": 318,
         "d": 2000
       },
       "sinir": {
@@ -566,6 +567,17 @@
       },
       "hazir": [
         {
+          "ad": "Queen",
+          "aciklama": "160 × 200, orijinal",
+          "olcu": {
+            "w": 1600,
+            "h": 318,
+            "d": 2000
+          },
+          "profil": "koyu-gri",
+          "panel": "koyu-gri"
+        },
+        {
           "ad": "Tek kişilik",
           "aciklama": "90 × 200",
           "olcu": {
@@ -586,17 +598,6 @@
           },
           "profil": "acik-gri",
           "panel": "koyu-gri"
-        },
-        {
-          "ad": "Queen",
-          "aciklama": "160 × 200, orijinal",
-          "olcu": {
-            "w": 1600,
-            "h": 350,
-            "d": 2000
-          },
-          "profil": "koyu-gri",
-          "panel": "koyu-gri"
         }
       ]
     },
@@ -605,9 +606,9 @@
       "ad": "Sigma Modüler Koltuk",
       "tasarim": true,
       "olcu": {
-        "w": 800,
-        "h": 760,
-        "d": 850
+        "w": 820,
+        "h": 740,
+        "d": 820
       },
       "sinir": {
         "w": {
@@ -628,23 +629,23 @@
       },
       "hazir": [
         {
+          "ad": "Standart",
+          "aciklama": "Orijinal ölçü",
+          "olcu": {
+            "w": 820,
+            "h": 740,
+            "d": 820
+          },
+          "profil": "acik-gri",
+          "panel": "koyu-gri"
+        },
+        {
           "ad": "Dar",
           "aciklama": "Küçük salon",
           "olcu": {
             "w": 650,
             "h": 720,
             "d": 800
-          },
-          "profil": "acik-gri",
-          "panel": "koyu-gri"
-        },
-        {
-          "ad": "Standart",
-          "aciklama": "Orijinal ölçü",
-          "olcu": {
-            "w": 800,
-            "h": 760,
-            "d": 850
           },
           "profil": "acik-gri",
           "panel": "koyu-gri"
@@ -667,9 +668,9 @@
       "ad": "Nest Pişirme Modülü",
       "tasarim": true,
       "olcu": {
-        "w": 500,
+        "w": 480,
         "h": 200,
-        "d": 600
+        "d": 627
       },
       "sinir": {
         "w": {
@@ -683,30 +684,30 @@
           "neden": "Ocak yüksekliği ve ray: en az 18 cm."
         },
         "d": {
-          "min": 500,
-          "max": 700,
+          "min": 527,
+          "max": 727,
           "neden": "Teleskopik raylar 350–700 mm boylarında."
         }
       },
       "hazir": [
+        {
+          "ad": "Standart",
+          "aciklama": "Orijinal ölçü",
+          "olcu": {
+            "w": 480,
+            "h": 200,
+            "d": 627
+          },
+          "profil": "acik-gri",
+          "panel": "koyu-gri"
+        },
         {
           "ad": "Tekli ocak",
           "aciklama": "Kartuşlu kamp ocağı",
           "olcu": {
             "w": 400,
             "h": 200,
-            "d": 500
-          },
-          "profil": "acik-gri",
-          "panel": "koyu-gri"
-        },
-        {
-          "ad": "Standart",
-          "aciklama": "Orijinal ölçü",
-          "olcu": {
-            "w": 500,
-            "h": 200,
-            "d": 600
+            "d": 627
           },
           "profil": "acik-gri",
           "panel": "koyu-gri"
@@ -717,7 +718,7 @@
           "olcu": {
             "w": 650,
             "h": 220,
-            "d": 600
+            "d": 627
           },
           "profil": "koyu-gri",
           "panel": "kirmizi"
@@ -729,8 +730,8 @@
       "ad": "Nest Enerji Modülü",
       "tasarim": true,
       "olcu": {
-        "w": 500,
-        "h": 400,
+        "w": 480,
+        "h": 380,
         "d": 600
       },
       "sinir": {
@@ -752,23 +753,23 @@
       },
       "hazir": [
         {
-          "ad": "Kompakt",
-          "aciklama": "1 kWh sınıfı istasyon",
+          "ad": "Standart",
+          "aciklama": "Orijinal ölçü",
           "olcu": {
-            "w": 400,
-            "h": 350,
-            "d": 500
+            "w": 480,
+            "h": 380,
+            "d": 600
           },
           "profil": "acik-gri",
           "panel": "koyu-gri"
         },
         {
-          "ad": "Standart",
-          "aciklama": "Orijinal ölçü",
+          "ad": "Kompakt",
+          "aciklama": "1 kWh sınıfı istasyon",
           "olcu": {
-            "w": 500,
-            "h": 400,
-            "d": 600
+            "w": 400,
+            "h": 340,
+            "d": 500
           },
           "profil": "acik-gri",
           "panel": "koyu-gri"
@@ -778,11 +779,498 @@
           "aciklama": "2+ kWh, iki cihaz",
           "olcu": {
             "w": 750,
-            "h": 450,
+            "h": 440,
             "d": 650
           },
           "profil": "koyu-gri",
           "panel": "mavi"
+        }
+      ]
+    },
+    "donusen-masa": {
+      "slug": "sigma-donusen-masa",
+      "ad": "Kafesten Dönüşen Masa",
+      "olcuNotu": "Ölçü sabit: parçalar köpek kafesiyle ortak.",
+      "olcu": {
+        "w": 1180,
+        "h": 780,
+        "d": 600
+      },
+      "sinir": {
+        "w": {
+          "min": 1180,
+          "max": 1180,
+          "neden": "Parçalar kafesle ortak."
+        },
+        "h": {
+          "min": 780,
+          "max": 780,
+          "neden": "Parçalar kafesle ortak."
+        },
+        "d": {
+          "min": 600,
+          "max": 600,
+          "neden": "Parçalar kafesle ortak."
+        }
+      },
+      "hazir": [
+        {
+          "ad": "Kafesle aynı",
+          "aciklama": "Açık gri, koyu panel",
+          "olcu": {
+            "w": 1180,
+            "h": 780,
+            "d": 600
+          },
+          "profil": "acik-gri",
+          "panel": "koyu-gri"
+        },
+        {
+          "ad": "Koyu",
+          "aciklama": "Tek ton",
+          "olcu": {
+            "w": 1180,
+            "h": 780,
+            "d": 600
+          },
+          "profil": "koyu-gri",
+          "panel": "koyu-gri"
+        },
+        {
+          "ad": "Yeşil",
+          "aciklama": "Renkli tabla",
+          "olcu": {
+            "w": 1180,
+            "h": 780,
+            "d": 600
+          },
+          "profil": "koyu-gri",
+          "panel": "yesil"
+        }
+      ]
+    },
+    "donusen-komodin": {
+      "slug": "sigma-donusen-komodin",
+      "ad": "Kafesten Dönüşen Komodin",
+      "olcuNotu": "Ölçü sabit: parçalar köpek kafesiyle ortak.",
+      "olcu": {
+        "w": 600,
+        "h": 565,
+        "d": 410
+      },
+      "sinir": {
+        "w": {
+          "min": 600,
+          "max": 600,
+          "neden": "Parçalar kafesle ortak."
+        },
+        "h": {
+          "min": 565,
+          "max": 565,
+          "neden": "Parçalar kafesle ortak."
+        },
+        "d": {
+          "min": 410,
+          "max": 410,
+          "neden": "Parçalar kafesle ortak."
+        }
+      },
+      "hazir": [
+        {
+          "ad": "Kafesle aynı",
+          "aciklama": "Açık gri, koyu panel",
+          "olcu": {
+            "w": 600,
+            "h": 565,
+            "d": 410
+          },
+          "profil": "acik-gri",
+          "panel": "koyu-gri"
+        },
+        {
+          "ad": "Koyu",
+          "aciklama": "Tek ton",
+          "olcu": {
+            "w": 600,
+            "h": 565,
+            "d": 410
+          },
+          "profil": "koyu-gri",
+          "panel": "koyu-gri"
+        },
+        {
+          "ad": "Yeşil",
+          "aciklama": "Renkli panel",
+          "olcu": {
+            "w": 600,
+            "h": 565,
+            "d": 410
+          },
+          "profil": "koyu-gri",
+          "panel": "yesil"
+        }
+      ]
+    },
+    "donusen-pano": {
+      "slug": "sigma-duvar-panosu",
+      "ad": "Kafesten Dönüşen Duvar Panosu",
+      "olcuNotu": "Ölçü sabit: parçalar köpek kafesiyle ortak.",
+      "olcu": {
+        "w": 1180,
+        "h": 600,
+        "d": 20
+      },
+      "sinir": {
+        "w": {
+          "min": 1180,
+          "max": 1180,
+          "neden": "Parçalar kafesle ortak."
+        },
+        "h": {
+          "min": 600,
+          "max": 600,
+          "neden": "Parçalar kafesle ortak."
+        },
+        "d": {
+          "min": 20,
+          "max": 20,
+          "neden": "Parçalar kafesle ortak."
+        }
+      },
+      "hazir": [
+        {
+          "ad": "Kafesle aynı",
+          "aciklama": "Açık gri profil",
+          "olcu": {
+            "w": 1180,
+            "h": 600,
+            "d": 20
+          },
+          "profil": "acik-gri",
+          "panel": "koyu-gri"
+        },
+        {
+          "ad": "Koyu",
+          "aciklama": "Koyu gri profil",
+          "olcu": {
+            "w": 1180,
+            "h": 600,
+            "d": 20
+          },
+          "profil": "koyu-gri",
+          "panel": "koyu-gri"
+        }
+      ],
+      "panelRenk": false,
+      "panelAlani": 0.43
+    },
+    "donusen-raf": {
+      "slug": "sigma-donusen-raf",
+      "ad": "Kafesten Dönüşen Raf",
+      "olcuNotu": "Ölçü sabit: parçalar köpek kafesiyle ortak.",
+      "olcu": {
+        "w": 800,
+        "h": 1175,
+        "d": 600
+      },
+      "sinir": {
+        "w": {
+          "min": 800,
+          "max": 800,
+          "neden": "Parçalar kafesle ortak."
+        },
+        "h": {
+          "min": 1175,
+          "max": 1175,
+          "neden": "Parçalar kafesle ortak."
+        },
+        "d": {
+          "min": 600,
+          "max": 600,
+          "neden": "Parçalar kafesle ortak."
+        }
+      },
+      "hazir": [
+        {
+          "ad": "Kafesle aynı",
+          "aciklama": "Açık gri, koyu panel",
+          "olcu": {
+            "w": 800,
+            "h": 1175,
+            "d": 600
+          },
+          "profil": "acik-gri",
+          "panel": "koyu-gri"
+        },
+        {
+          "ad": "Koyu",
+          "aciklama": "Tek ton",
+          "olcu": {
+            "w": 800,
+            "h": 1175,
+            "d": 600
+          },
+          "profil": "koyu-gri",
+          "panel": "koyu-gri"
+        },
+        {
+          "ad": "Yeşil",
+          "aciklama": "Renkli panel",
+          "olcu": {
+            "w": 800,
+            "h": 1175,
+            "d": 600
+          },
+          "profil": "koyu-gri",
+          "panel": "yesil"
+        }
+      ]
+    },
+    "raf": {
+      "slug": "sigma-raf",
+      "ad": "Sigma Raf",
+      "tasarim": false,
+      "olcu": {
+        "w": 800,
+        "h": 1575,
+        "d": 300
+      },
+      "sinir": {
+        "w": {
+          "min": 500,
+          "max": 900,
+          "neden": "90 cm üstünde kitap ağırlığında kayıtlar fazla esner."
+        },
+        "h": {
+          "min": 1200,
+          "max": 1800,
+          "neden": "180 cm üstünde en üst rafa uzanmak zor."
+        },
+        "d": {
+          "min": 250,
+          "max": 400,
+          "neden": "Kitap derinliği 25 cm; 40 cm üstünde arkadaki kitap görünmez."
+        }
+      },
+      "hazir": [
+        {
+          "ad": "Standart",
+          "aciklama": "Orijinal ölçü",
+          "olcu": {
+            "w": 800,
+            "h": 1575,
+            "d": 300
+          },
+          "profil": "acik-gri",
+          "panel": "koyu-gri"
+        },
+        {
+          "ad": "Dar",
+          "aciklama": "Köşe için",
+          "olcu": {
+            "w": 600,
+            "h": 1575,
+            "d": 300
+          },
+          "profil": "acik-gri",
+          "panel": "koyu-gri"
+        },
+        {
+          "ad": "Alçak",
+          "aciklama": "Pencere altı",
+          "olcu": {
+            "w": 800,
+            "h": 1205,
+            "d": 300
+          },
+          "profil": "koyu-gri",
+          "panel": "yesil"
+        }
+      ]
+    },
+    "tv": {
+      "slug": "sigma-tv-unitesi",
+      "ad": "Sigma TV Ünitesi",
+      "tasarim": true,
+      "olcu": {
+        "w": 1580,
+        "h": 390,
+        "d": 410
+      },
+      "sinir": {
+        "w": {
+          "min": 1200,
+          "max": 1700,
+          "neden": "170 cm üstünde ortaya ikinci ara ayak gerekir."
+        },
+        "h": {
+          "min": 300,
+          "max": 550,
+          "neden": "Ekranın ortası göz hizasında kalsın diye 30–55 cm."
+        },
+        "d": {
+          "min": 350,
+          "max": 500,
+          "neden": "Oyun konsolu ve kablo payı 35 cm; 50 cm üstü koridoru daraltır."
+        }
+      },
+      "hazir": [
+        {
+          "ad": "Standart",
+          "aciklama": "Orijinal ölçü",
+          "olcu": {
+            "w": 1580,
+            "h": 390,
+            "d": 410
+          },
+          "profil": "acik-gri",
+          "panel": "koyu-gri"
+        },
+        {
+          "ad": "Kompakt",
+          "aciklama": "Küçük salon",
+          "olcu": {
+            "w": 1300,
+            "h": 390,
+            "d": 410
+          },
+          "profil": "acik-gri",
+          "panel": "koyu-gri"
+        },
+        {
+          "ad": "Yüksek",
+          "aciklama": "Yatak odası",
+          "olcu": {
+            "w": 1580,
+            "h": 500,
+            "d": 410
+          },
+          "profil": "koyu-gri",
+          "panel": "mavi"
+        }
+      ]
+    },
+    "ayakkabilik": {
+      "slug": "sigma-ayakkabilik",
+      "ad": "Sigma Ayakkabılık",
+      "tasarim": true,
+      "olcu": {
+        "w": 800,
+        "h": 783,
+        "d": 300
+      },
+      "sinir": {
+        "w": {
+          "min": 500,
+          "max": 1100,
+          "neden": "50 cm altı iki çift; 110 cm üstünde tel raflar ortadan destek ister."
+        },
+        "h": {
+          "min": 603,
+          "max": 883,
+          "neden": "Üç raf için en az 60 cm; 88 cm üstünde raf araları gereksiz açılır."
+        },
+        "d": {
+          "min": 270,
+          "max": 400,
+          "neden": "Ayakkabı boyu: en az 27 cm."
+        }
+      },
+      "hazir": [
+        {
+          "ad": "Standart",
+          "aciklama": "Orijinal ölçü",
+          "olcu": {
+            "w": 800,
+            "h": 783,
+            "d": 300
+          },
+          "profil": "acik-gri",
+          "panel": "koyu-gri"
+        },
+        {
+          "ad": "Dar",
+          "aciklama": "Kapı yanı",
+          "olcu": {
+            "w": 600,
+            "h": 783,
+            "d": 300
+          },
+          "profil": "acik-gri",
+          "panel": "koyu-gri"
+        },
+        {
+          "ad": "Aile",
+          "aciklama": "Daha çok çift",
+          "olcu": {
+            "w": 1100,
+            "h": 783,
+            "d": 330
+          },
+          "profil": "koyu-gri",
+          "panel": "koyu-gri"
+        }
+      ]
+    },
+    "komodin": {
+      "slug": "sigma-komodin",
+      "ad": "Sigma Komodin",
+      "tasarim": true,
+      "olcu": {
+        "w": 480,
+        "h": 523,
+        "d": 410
+      },
+      "sinir": {
+        "w": {
+          "min": 400,
+          "max": 600,
+          "neden": "40 cm altında çekmece işe yaramaz."
+        },
+        "h": {
+          "min": 453,
+          "max": 653,
+          "neden": "Yatak yüksekliğine göre 45–65 cm."
+        },
+        "d": {
+          "min": 410,
+          "max": 500,
+          "neden": "Çekmece rayı 40 cm; altına inmez."
+        }
+      },
+      "hazir": [
+        {
+          "ad": "Standart",
+          "aciklama": "Orijinal ölçü",
+          "olcu": {
+            "w": 480,
+            "h": 523,
+            "d": 410
+          },
+          "profil": "acik-gri",
+          "panel": "koyu-gri"
+        },
+        {
+          "ad": "Alçak",
+          "aciklama": "Alçak yatak için",
+          "olcu": {
+            "w": 480,
+            "h": 453,
+            "d": 410
+          },
+          "profil": "acik-gri",
+          "panel": "koyu-gri"
+        },
+        {
+          "ad": "Geniş",
+          "aciklama": "Büyük lamba, kitaplar",
+          "olcu": {
+            "w": 600,
+            "h": 553,
+            "d": 410
+          },
+          "profil": "koyu-gri",
+          "panel": "yesil"
         }
       ]
     }
