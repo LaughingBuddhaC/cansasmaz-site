@@ -468,6 +468,10 @@ html { scroll-behavior: smooth; }
 footer .wrap.legal{display:flex;flex-wrap:wrap;gap:6px 18px;justify-content:flex-start;box-sizing:border-box;width:100%;margin-top:14px}footer .legal a{color:inherit}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Product", "name": "Sigma Çalışma Masası – DIY dijital paket", "description": "Sigma profil çalışma masası: kaynak yok, delme yok, sadece cıvata. Montaj kılavuzu, kesim listesi ve panel DXF dosyası — €9,99.", "image": ["https://shop.cansasmaz.com/sigma-desk/img/kullanim.jpg", "https://shop.cansasmaz.com/sigma-desk/img/iso-1.webp"], "brand": {"@type": "Brand", "name": "Can Sasmaz Studio"}, "url": "https://shop.cansasmaz.com/sigma-desk/", "offers": {"@type": "Offer", "price": "9.99", "priceCurrency": "EUR", "availability": "https://schema.org/InStock", "url": "https://shop.cansasmaz.com/sigma-desk/"}}</script>
+<link rel="alternate" hreflang="tr" href="https://shop.cansasmaz.com/sigma-desk/">
+<link rel="alternate" hreflang="en" href="https://shop.cansasmaz.com/en/sigma-desk/">
+<link rel="alternate" hreflang="x-default" href="https://shop.cansasmaz.com/en/sigma-desk/">
+<style data-dil>.dil{display:inline-flex;flex:none;gap:2px;padding:3px;border-radius:999px;background:rgba(128,128,136,.16);font:600 12px/1 Inter,system-ui,sans-serif;letter-spacing:.02em}.dil a,.dil b{display:grid;place-items:center;min-width:32px;height:26px;border-radius:999px;color:inherit;text-decoration:none;font-weight:600}.dil a{opacity:.72}.dil a:hover{opacity:1}.dil b{background:var(--surface-raised,#fff);color:var(--ink,#1d1d1f);box-shadow:0 1px 3px rgba(0,0,0,.14)}.ui.top .dil{margin-left:auto;margin-right:10px;pointer-events:auto}.ust .dil{margin-left:auto;margin-right:10px}.cs-localnav-in>.dil{margin-left:auto}.cs-localnav-in .cs-localnav-title{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.cs-localnav-in>.cs-btn{flex:none}@media(max-width:480px){.dil a,.dil b{min-width:28px}}</style>
 </head>
 <body>
 <nav class="cs-localnav" aria-label="Ürün">
@@ -480,7 +484,7 @@ footer .wrap.legal{display:flex;flex-wrap:wrap;gap:6px 18px;justify-content:flex
       <a href="#paket">Paket</a>
       <a href="#detaylar">Detaylar</a>
     </div>
-    <a class="cs-btn cs-btn-primary cs-btn-sm" href="#satin-al">Satın al</a>
+    <span class="dil" role="group" aria-label="Dil"><b aria-current="true">TR</b><a href="/en/sigma-desk/" hreflang="en" lang="en" aria-label="English">EN</a></span><a class="cs-btn cs-btn-primary cs-btn-sm" href="#satin-al">Satın al</a>
   </div>
 </nav>
 
@@ -701,7 +705,7 @@ footer .wrap.legal{display:flex;flex-wrap:wrap;gap:6px 18px;justify-content:flex
     while (svg.firstChild) svg.removeChild(svg.firstChild);
     var K = 1000 / 6000, kerf = 3;
     var colors = { 750: css('--brand'), 740: css('--ink'), 580: css('--gold'), 550: css('--series-moduler') };
-    var bars = [[750, 750, 750, 750, 740, 740, 740, 580], [580, 550, 550, 550]];
+    var bars = [];
     var mk = function (tag, a) { var e = document.createElementNS(NS, tag); for (var k in a) e.setAttribute(k, a[k]); svg.appendChild(e); return e; };
     bars.forEach(function (bar, bi) {
       var y = bi * 72 + 6, x = 0, used = 0;
