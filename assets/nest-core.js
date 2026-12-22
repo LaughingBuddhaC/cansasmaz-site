@@ -49,7 +49,7 @@
     /* kapalı konum farkı */
     var oz = -1e9, iz = -1e9;
     this.P.forEach(function (p) { var fz = p.c0.z + p.e0.z / 2; if (p.group === 'outer' && p.kind !== 'cap') oz = Math.max(oz, fz); if (p.group === 'inner' && p.kind === 'panel') iz = Math.max(iz, fz); });
-    this.delta = (iz > -1e8 && oz > -1e8) ? Math.max(0, iz - oz) : 0;
+    this.delta = info[0] && info[0].acilim ? info[0].acilim / 1000 : (iz > -1e8 && oz > -1e8) ? Math.max(0, iz - oz) : 0;
     /* kapalı koordinatlar ve çerçeve bölgesi */
     var lo = new T.Vector3(1e9, 1e9, 1e9), hi = new T.Vector3(-1e9, -1e9, -1e9), all = new T.Box3();
     this.P.forEach(function (p) {
