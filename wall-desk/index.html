@@ -741,7 +741,7 @@ footer .wrap.legal{display:flex;flex-wrap:wrap;gap:6px 18px;justify-content:flex
       scene.add(gltf.scene);
       var hareket = kur(gltf.scene);
       var box = new THREE.Box3().setFromObject(gltf.scene), c = new THREE.Vector3(0, h > w ? 1.24 : 1.14, 0.40), r = 1.12 * Math.max(1, 1.2 * h / w);
-      cam.position.set(c.x - r * 1.6, c.y + r * 1.1, c.z + r * 2.2); cam.lookAt(c);
+      cam.position.set(c.x + r * 1.6, c.y + r * 1.1, c.z + r * 2.2); cam.lookAt(c);
       var ctl = new THREE.OrbitControls(cam, renderer.domElement); ctl.target.copy(c);
       ctl.enableDamping = true; ctl.minDistance = r * 1.2; ctl.maxDistance = r * 6;
       ctl.autoRotate = !matchMedia('(prefers-reduced-motion: reduce)').matches; ctl.autoRotateSpeed = 0.8;
